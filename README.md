@@ -220,6 +220,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Text Blaze](https://blaze.today)                  | AI-powered text automation and templates.                     | Freemium | Free plan with 20 snippets        |
 | [DDScore](https://www.ddscore.ai/) | Cross-checks private-company pitch decks and supporting documents against public sources. | Paid | Public sample report |
 | [MindMap AI  ](https://mindmapai.app/ai-mindmap-maker)   | AI-powered mindmapping tool                     | Freemium | Free plan with Create unlimited mindmaps without ai      |
+| [DisconfirmAI](https://disconfirmai.com/en)             | AI investment research that looks for disconfirming evidence before you form a thesis. Daily reading, earnings research, condition radar. | Freemium | Free to try                       |
 
 ---
 
