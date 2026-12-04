@@ -113,6 +113,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Elai.io](https://elai.io)             | Avatar-based videos with dynamic input and languages.             | Freemium | Free demo available         |
 | [Dance AI Generator](https://danceaigenerator.com/?utm_source=github&utm_medium=github&utm_campaign=kahkashanshaik_Awesome-AI-Tools) | Turn one photo of a person or pet into a 6-second 9:16 dance video. | Paid | Free photo check |
 | [Synthesys](https://synthesys.io)      | AI voice + avatar-based video creation.                           | Paid     | Free demo video             |
+| [ImagineClip](https://imagineclip.com) | AI video generator for avatar clips, stylized scenes, and social-ready videos. | Freemium | Free plan available         |
 | [Animaker](https://www.animaker.com)   | AI + drag-drop cartoon & explainer video tool.                    | Freemium | Free with limited exports   |
 | [Papercup](https://www.papercup.com)   | AI voice dubbing and translation for video.                       | Paid     | Request demo                |
 | [Dubverse](https://dubverse.ai)        | Auto-dub videos into 30+ languages using AI.                      | Freemium | Free trial with watermark   |
