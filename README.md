@@ -152,6 +152,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Zapier AI Chatbot](https://zapier.com/ai)         | Build bots that connect to 6,000+ apps using Zapier.          | Freemium | Free tier with limits                    |
 | [Botpress](https://botpress.com)                   | Open-source platform to build custom chatbots.                | Freemium | Free self-hosted version                 |
 | [Tiledesk](https://www.tiledesk.com)               | AI-enabled live chat and customer support automation.         | Freemium | Free plan with limited bots              |
+| [GPTBot.uz](https://gptbot.uz/en/) | Browser AI chat in Uzbek and Russian, with no installation. | Paid | 3 free trial answers, then a paid package |
 
 ---
 
