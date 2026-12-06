@@ -105,6 +105,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Kapwing](https://www.kapwing.com)     | AI video tools, subtitling, meme gen, and repurposing.            | Freemium | Free exports with watermark |
 | [Wisecut](https://www.wisecut.video)   | AI auto-cut, subtitle, and music sync for talking videos.         | Freemium | Limited free plan           |
 | [Invideo AI](https://invideo.io/ai)    | Create videos from prompts instantly with narration.              | Freemium | 3 free AI videos/month      |
+| [Kling AI](https://kling.ai)           | Text-to-video, image-to-video, storyboards, and OAuth 2.1 MCP.    | Freemium | Daily free credits          |
 | [Animoto](https://animoto.com)         | Drag-drop AI-based video maker for marketing.                     | Freemium | Free with branding          |
 | [Hour One](https://www.hourone.ai)     | Text-to-video using AI avatars for training/comms.                | Paid     | Free demo on signup         |
 | [Fliki](https://fliki.ai)              | Convert scripts/blogs to videos using AI voices & scenes.         | Freemium | 5 min/month free            |
