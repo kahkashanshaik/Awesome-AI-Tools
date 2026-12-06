@@ -119,6 +119,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Nova AI](https://www.trynova.ai)      | AI-based video editing, translation, and subtitle gen.            | Freemium | Free with limited features  |
 | [ImagineClip](https://imagineclip.com?ref=kahkashanshaik-awesome-ai-tools) | AI video generator for social clips, avatars, and stylized scenes. | Freemium | Limited free generation     |
 | [Seedance AI Video Generator](https://www.seeddance.io/) | Browser-based AI video generator with Seedance 2.5, Kling, Veo and Wan models for text-to-video and image-to-video. | Freemium | First clip free, no login |
+| [Giky API](https://gikyapi.com/) | Bearer-authenticated REST API for turning text prompts or reference images into short async video jobs for developer workflows. | Paid, prepaid usage | No free generation quota documented |
 
 ---
 
