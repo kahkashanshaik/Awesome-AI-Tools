@@ -220,6 +220,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Text Blaze](https://blaze.today)                  | AI-powered text automation and templates.                     | Freemium | Free plan with 20 snippets        |
 | [DDScore](https://www.ddscore.ai/) | Cross-checks private-company pitch decks and supporting documents against public sources. | Paid | Public sample report |
 | [MindMap AI  ](https://mindmapai.app/ai-mindmap-maker)   | AI-powered mindmapping tool                     | Freemium | Free plan with Create unlimited mindmaps without ai      |
+| [Plainsay](https://plainsay.app) | MIT-licensed native Swift/AppKit macOS menu bar dictation app running WhisperKit & Parakeet locally on Apple silicon. | Freemium | Free unlimited local mode (no account); optional Cloud US$4/mo or US$40/yr, VAT included |
 
 ---
 
