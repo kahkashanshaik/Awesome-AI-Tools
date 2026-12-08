@@ -147,6 +147,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [AutoGPT](https://github.com/Torantulino/Auto-GPT) | Open-source autonomous GPT-4 agent runner (install locally).  | Free     | Requires OpenAI API key                  |
 | [Superagent](https://www.superagent.sh)            | Build, deploy and host custom GPT agents.                     | Freemium | Free tier with 100 messages/day          |
 | [OpenAgents](https://openagents.dev)               | Multi-agent framework for research & automation.              | Free     | Open-source                              |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | Keyless hosted docs MCP & Ed25519 prepaid spend API for AI agents (virtual Visa/MC, 150+ country eSIMs, 20,000+ gift cards). | Free / Open-source | Free keyless docs MCP (MIT)              |
 | [Quora Poe](https://poe.com)                       | Unified platform to chat with GPT-4, Claude, Mistral, etc.    | Freemium | Free with daily GPT-4/Claude messages    |
 | [FlowiseAI](https://flowiseai.com)                 | Drag-and-drop UI to build chatbot apps with LangChain.        | Free     | Open-source                              |
 | [Zapier AI Chatbot](https://zapier.com/ai)         | Build bots that connect to 6,000+ apps using Zapier.          | Freemium | Free tier with limits                    |
