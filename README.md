@@ -220,6 +220,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Text Blaze](https://blaze.today)                  | AI-powered text automation and templates.                     | Freemium | Free plan with 20 snippets        |
 | [DDScore](https://www.ddscore.ai/) | Cross-checks private-company pitch decks and supporting documents against public sources. | Paid | Public sample report |
 | [MindMap AI  ](https://mindmapai.app/ai-mindmap-maker)   | AI-powered mindmapping tool                     | Freemium | Free plan with Create unlimited mindmaps without ai      |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Evidence-based 15-language health & clinical reference with 16 browser-private calculators, 5 SKILL.md agent skills, and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`). | Free | 100% free, no signup or API key |
 
 ---
 
