@@ -201,6 +201,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Notion AI](https://www.notion.so/product/ai)      | AI assistant for notes, docs, wikis, and project management.  | Paid     | Free trial with limited use       |
 | [GrammarlyGO](https://www.grammarly.com/ai)        | AI writing assistant for emails, documents, and editing.      | Freemium | Free plan available               |
 | [Mem](https://mem.ai)                              | AI-powered note-taking app with auto-organizing and recall.   | Freemium | Free basic plan                   |
+| [ReMynd](https://remyndai.com)                                   | Local photographic memory for your Mac and your AI agents.    | Freemium | Free plan available               |
 | [Reflect](https://reflect.app)                     | AI-assisted thinking and journaling tool with backlinking.    | Freemium | 14-day free trial                 |
 | [Motion](https://www.usemotion.com)                | AI calendar that schedules tasks, meetings, and priorities.   | Paid     | 7-day free trial                  |
 | [Superhuman AI](https://superhuman.com)            | AI-accelerated email client for faster writing & triage.      | Paid     | Trial on request                  |
