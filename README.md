@@ -83,6 +83,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Photosonic by Writesonic](https://photosonic.writesonic.com)                | AI image generation by the makers of Writesonic.      | Freemium | 15 free credits                               |
 | [Magic Studio](https://magicstudio.com/tools/ai-image-generator)             | Create product shots, background removal + image gen. | Freemium | Free basic features                           |
 | [Nor Canvas](https://norcanvas.com/)                                        | Hosted infinite-canvas workbench for AI images and short videos. | Freemium | 100 welcome credits for new accounts         |
+| [Nexior](https://github.com/AceDataCloud/Nexior) | Self-hostable workspace for editing reference images and organizing drafts by project. | Paid | MIT-licensed app; generation requires a metered API key |
 
 ---
 
