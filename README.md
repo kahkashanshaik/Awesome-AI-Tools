@@ -128,6 +128,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 
 ---
 
+- **[Velorimi](https://velorimi.com)** - Browser-based AI character roleplay & interactive story platform with dynamic emotion sprites, editable memory, worldbooks, and 10 languages.
 ## 📋 AI Chatbots & Agents Comparison
 
 | Tool Name                                          | Description                                                   | Pricing  | Free Credits / Trial                     |
