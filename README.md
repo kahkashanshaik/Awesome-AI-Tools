@@ -211,7 +211,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Otter.ai](https://otter.ai)                       | Real-time transcription and AI-powered meeting notes.         | Freemium | 300 mins/month free               |
 | [SaneBox](https://www.sanebox.com)                 | AI for email prioritization and inbox decluttering.           | Paid     | 14-day free trial                 |
 | [Compose AI](https://www.compose.ai)               | Chrome extension for AI writing and autocompletion.           | Freemium | Free plan available               |
-| [Taskade](https://www.taskade.com)                 | AI-powered to-do lists, project management, and mind maps.    | Freemium | Free plan with 3 workspaces       |
+| [Taskade](https://www.taskade.com)                 | Workspace for projects, AI agents and automations.            | Freemium | Free plan available               |
 | [ClickUp AI](https://clickup.com/features/ai)      | AI features inside ClickUp for task creation and summaries.   | Freemium | Free plan with optional AI add-on |
 | [Reclaim.ai](https://reclaim.ai)                   | Smart calendar assistant that auto-schedules tasks.           | Freemium | Free plan with 1 calendar sync    |
 | [Motion AI Email](https://www.usemotion.com/email) | AI-generated email replies and triage in inbox.               | Paid     | Included in Motion trial          |
