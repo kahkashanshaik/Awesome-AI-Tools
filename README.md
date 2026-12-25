@@ -151,7 +151,8 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [FlowiseAI](https://flowiseai.com)                 | Drag-and-drop UI to build chatbot apps with LangChain.        | Free     | Open-source                              |
 | [Zapier AI Chatbot](https://zapier.com/ai)         | Build bots that connect to 6,000+ apps using Zapier.          | Freemium | Free tier with limits                    |
 | [Botpress](https://botpress.com)                   | Open-source platform to build custom chatbots.                | Freemium | Free self-hosted version                 |
-| [Tiledesk](https://www.tiledesk.com)               | AI-enabled live chat and customer support automation.         | Freemium | Free plan with limited bots              |
+| [Tiledesk](https://www.tiledesk.com)               | AI-enabled live chat and customer support automation.         | Freemium | Free plan with limited bots |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat with S1 Mini/S1/S1 Pro/S2/Coder/S3 free models, S4/S4.1 premium, SebImage, and API. No sign-up needed. Tools+reasoning supported, models trained by Seb AI Inc. | Freemium | Free models, no sign-up needed |
 
 ---
 
