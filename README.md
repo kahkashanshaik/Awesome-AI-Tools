@@ -185,6 +185,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [SuperAGI](https://superagi.com)                                    | Open-source autonomous coding agents.                            | Free     | Open-source                    |
 | [Refact.ai](https://refact.ai)                                      | AI assistant for private codebases and self-hosting.             | Freemium | Free plan with VS Code support |
 | [StarCoder (BigCode)](https://huggingface.co/bigcode/starcoder)     | Open-source multilingual LLM for code (Hugging Face).            | Free     | Open API access                |
+| [MartLLM](https://martllm.com)                                     | One OpenAI/Anthropic-compatible API for 1,400+ chat, image, video and voice models, priced per call. | Paid     | Sign-up credit                |
 
 ---
 
