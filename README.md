@@ -143,6 +143,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Character.AI](https://beta.character.ai)          | Create and talk with AI personas (roleplay, celebs, etc.).    | Free     | Unlimited text chats                     |
 | [HuggingChat](https://huggingface.co/chat/)        | Open-source chatbot alternative to ChatGPT.                   | Free     | Unlimited access                         |
 | [Janitor AI](https://www.janitorai.com)            | NSFW-friendly chatbot with customizable characters.           | Freemium | Free with API key (OpenAI/others)        |
+| [SillyTavern Online](https://sillytavern.us) | Browser-hosted AI character roleplay with character cards, worldbooks, and Chat Bubbles mode. | Freemium |
 | [AgentGPT](https://agentgpt.reworkd.ai/)           | Deploy autonomous GPT-powered agents in-browser.              | Freemium | Free limited runs                        |
 | [AutoGPT](https://github.com/Torantulino/Auto-GPT) | Open-source autonomous GPT-4 agent runner (install locally).  | Free     | Requires OpenAI API key                  |
 | [Superagent](https://www.superagent.sh)            | Build, deploy and host custom GPT agents.                     | Freemium | Free tier with 100 messages/day          |
