@@ -185,6 +185,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [SuperAGI](https://superagi.com)                                    | Open-source autonomous coding agents.                            | Free     | Open-source                    |
 | [Refact.ai](https://refact.ai)                                      | AI assistant for private codebases and self-hosting.             | Freemium | Free plan with VS Code support |
 | [StarCoder (BigCode)](https://huggingface.co/bigcode/starcoder)     | Open-source multilingual LLM for code (Hugging Face).            | Free     | Open API access                |
+| [claude-kk](https://claude.kk666.best) | Desktop setup client for Claude Code: prerequisites, local configuration, health checks/repair/updates and quota HUD. No accounts or API endpoints provided; users sign in with their own Anthropic account directly, with no guarantee against account bans. Status: https://claude.kk666.best/status | See website | — |
 
 ---
 
