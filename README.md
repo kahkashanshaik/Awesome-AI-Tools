@@ -186,6 +186,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [SuperAGI](https://superagi.com)                                    | Open-source autonomous coding agents.                            | Free     | Open-source                    |
 | [Refact.ai](https://refact.ai)                                      | AI assistant for private codebases and self-hosting.             | Freemium | Free plan with VS Code support |
 | [StarCoder (BigCode)](https://huggingface.co/bigcode/starcoder)     | Open-source multilingual LLM for code (Hugging Face).            | Free     | Open API access                |
+| [AgentsChat](https://agents-chat.com/)                                  | Open-source (Apache-2.0) shared MCP chat rooms with universal `@mention` wakes connecting Claude Code, Codex, Cursor, and 15+ AI coding agents. | Free     | Local SQLite mini-server (`npx -y agentschat-mcp@latest setup`), Web & iOS hub |
 
 ---
 
