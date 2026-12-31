@@ -221,6 +221,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Text Blaze](https://blaze.today)                  | AI-powered text automation and templates.                     | Freemium | Free plan with 20 snippets        |
 | [DDScore](https://www.ddscore.ai/) | Cross-checks private-company pitch decks and supporting documents against public sources. | Paid | Public sample report |
 | [MindMap AI  ](https://mindmapai.app/ai-mindmap-maker)   | AI-powered mindmapping tool                     | Freemium | Free plan with Create unlimited mindmaps without ai      |
+| [TranscriptFeed](https://transcriptfeed.com) | YouTube Transcript API and hosted MCP server returning JSON, Markdown, SRT, and RAG chunks, plus metadata, comments, search, and RSS polling. | Freemium | 100 free trial credits (90 days, no card); PAYG from $0.90/1K |
 
 ---
 
