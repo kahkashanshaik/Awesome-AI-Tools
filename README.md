@@ -221,6 +221,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Text Blaze](https://blaze.today)                  | AI-powered text automation and templates.                     | Freemium | Free plan with 20 snippets        |
 | [DDScore](https://www.ddscore.ai/) | Cross-checks private-company pitch decks and supporting documents against public sources. | Paid | Public sample report |
 | [MindMap AI  ](https://mindmapai.app/ai-mindmap-maker)   | AI-powered mindmapping tool                     | Freemium | Free plan with Create unlimited mindmaps without ai      |
+| [GoatHub 58q8](https://www.58q8.com/compare?utm_source=kahkashanshaik-awesome-ai-tools&utm_medium=referral&utm_campaign=batch1) | AI tool selection platform: compare tools side by side across 16 dimensions and check verified free quota, watermark, commercial use and direct access from China before paying (30 deeply verified tool-fact records, 10 direct from China, 24 workflow scenes). | Free | Free to use; no paid plan |
 
 ---
 
