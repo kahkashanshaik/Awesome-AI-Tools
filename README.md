@@ -249,6 +249,7 @@ A curated collection of the **best AI tools** categorized for easy discovery. Co
 | [Omneky](https://omneky.com)                      | AI tool for automated creative advertising campaigns—designs UI assets like banners and social cards tailored to target audiences using AI and A/B optimization. | Paid | Contact for demo; enterprise pricing |
 | [Liquid Glass (Apple)](https://en.wikipedia.org/wiki/Liquid_Glass) | Apple’s new design language introduced at WWDC 2025, offering a “fluid glass-like” interface aesthetic. Defines a modern UI framework for multi-platform Apple apps. | Free | Part of iOS 26/macOS Tahoe etc. |
 | [Kite](https://kite.new) | Design canvas your team and AI agents share. Claude, ChatGPT, Cursor or Codex connect through Kite's hosted MCP server and draw real, editable layers (frames, text, components, auto layout); copy any frame as HTML, React or Tailwind, or to Figma. Mac, Windows and browser. | Freemium | Free plan: unlimited editors, 3 files, 200 agent actions/day; Pro $16/editor/mo yearly |
+| [Refto](https://refto.one/) | Mac and Windows library for design references: images, video, PDFs and web pages. AI models that run on your computer let you search by what a picture shows or says, and find similar images. Moodboards and a browser extension included. macOS 15+ on Apple silicon, or 64-bit Windows 10/11; in beta. | Paid | 15-day free trial, no card; then a one-time purchase from $18.99 |
 
 
 ---
